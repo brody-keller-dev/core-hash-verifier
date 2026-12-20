@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "core-hash-verifier"
+version = "0.3.3"
+description = "Lightweight Python CLI utility (46344b) for hash verifier with clean stdout formatting."
+authors = [{ name = "brody-keller-dev" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+hash-verifier = "hash_verifier.cli:main"
