@@ -1,0 +1,13 @@
+# brody-keller-dev local ignores (46344b)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.mypy_cache/
+*.log
+.coverage
